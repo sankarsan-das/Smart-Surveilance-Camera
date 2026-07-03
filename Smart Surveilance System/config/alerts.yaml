@@ -1,0 +1,24 @@
+# Alert engine configuration
+# Triggers after N detections within a time window (reduces false alarms)
+detection_threshold:
+  count: 3
+  window_seconds: 5.0
+
+# Minimum seconds between alerts for the same zone + track
+cooldown_seconds: 30.0
+
+# Dwell time before loitering alert (seconds, 0 = disabled)
+loitering_seconds: 15.0
+
+channels:
+  console: true
+  email: false
+  webhook: false
+
+# Save annotated snapshot on each alert
+save_snapshots: true
+snapshot_dir: data/snapshots
+
+# Log all alert events to CSV
+log_events: true
+log_path: data/logs/alerts.csv

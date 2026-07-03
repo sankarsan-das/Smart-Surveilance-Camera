@@ -1,0 +1,16 @@
+{
+  "camera_01": {
+    "back_door": {
+      "label": "Back Door Zone",
+      "points": [[400, 150], [880, 150], [880, 620], [400, 620]],
+      "alert_classes": [0],
+      "description": "Alert when a person enters the back door area"
+    },
+    "restricted_area": {
+      "label": "Restricted Area",
+      "points": [[150, 150], [350, 150], [350, 620], [150, 620]],
+      "alert_classes": [0],
+      "description": "High-priority zone near entry"
+    }
+  }
+}

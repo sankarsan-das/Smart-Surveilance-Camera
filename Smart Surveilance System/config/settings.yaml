@@ -1,0 +1,20 @@
+# Global YOLO11 surveillance settings
+model:
+  path: models/yolo11n.pt
+  conf: 0.45
+  iou: 0.5
+  device: ""  # empty = auto (cuda if available, else cpu)
+
+tracking:
+  tracker: botsort.yaml
+  persist: true
+
+# COCO class IDs to monitor (0 = person, 2 = car, 16 = dog, 17 = cat)
+target_classes:
+  - 0  # person only — ignore pets per blog example
+
+visualization:
+  show_window: true
+  save_output: false
+  output_path: data/outputs/annotated.mp4
+  line_width: 2

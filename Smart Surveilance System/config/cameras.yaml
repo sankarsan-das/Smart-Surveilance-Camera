@@ -1,0 +1,27 @@
+# Camera / video sources
+# Use 0 for default webcam, a file path, or an RTSP URL
+default_camera: camera_01
+
+cameras:
+  camera_01:
+    name: Back Door Camera
+    source: 0          # 0 = default webcam; try 1 or 2 if this fails
+    width: 640         # Use 0 for native resolution if your camera errors
+    height: 480
+    fps: 30
+
+  # Example: file-based testing
+  # camera_test:
+  #   name: Test Footage
+  #   source: data/videos/sample.mp4
+  #   width: 1280
+  #   height: 720
+  #   fps: 30
+
+  # Example: IP camera
+  # camera_rtsp:
+  #   name: Warehouse Entrance
+  #   source: rtsp://user:pass@192.168.1.100:554/stream
+  #   width: 1920
+  #   height: 1080
+  #   fps: 25

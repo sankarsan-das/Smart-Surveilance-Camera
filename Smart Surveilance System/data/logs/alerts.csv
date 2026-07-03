@@ -1,0 +1,3 @@
+timestamp,event_type,camera_id,zone_id,zone_label,track_id,class_name,confidence,message,snapshot_path
+2026-07-03T04:02:35.489397,intrusion,camera_01,back_door,Back Door Zone,1,person,0.8861,person detected in Back Door Zone,C:\Users\hp\Desktop\Smart Surveilance System\data\snapshots\camera_01_back_door_intrusion_20260703_040235.jpg
+2026-07-03T04:04:04.854543,intrusion,camera_01,restricted_area,Restricted Area,3,person,0.7650,person detected in Restricted Area,C:\Users\hp\Desktop\Smart Surveilance System\data\snapshots\camera_01_restricted_area_intrusion_20260703_040404.jpg
